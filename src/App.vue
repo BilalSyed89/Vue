@@ -1,38 +1,41 @@
 <template>
-  <header>
-    <nav>
-      <ul>
-        <li class="nav-item">
-          <img class="logo" src="./assets/build-a-bot-logo.png" alt="logo" />
-          Build-a-Bot
-        </li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <HomePage msg="Welcome to Your Vue.js App" />
-  </main>
+  <div id="app">
+    <header>
+      <nav>
+        <ul>
+          <li class="nav-item">
+            <img class="logo" src="./assets/build-a-bot-logo.png" alt="logo">
+            Build-a-Bot
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <batting />
+    </main>
+  </div>
 </template>
 
 <script>
-import HomePage from './components/HomePage.vue';
+import batting from './helloWords/batting.vue';
 
 export default {
   name: 'App',
   components: {
-    HomePage,
+    batting,
   },
 };
 </script>
 
-<style>
+<style scoped>
 #app {
   font-family: Avenir, Helvetica, Arial, sans-serif;
 }
 
-body {
-  background: linear-gradient(to bottom, #555, #999);
-  background-attachment: fixed;
+header {
+  background-color: #999;
+  width: 1460px;
+  margin: 0 auto;
 }
 
 main {
@@ -41,12 +44,6 @@ main {
   background-color: white;
   width: 1400px;
   min-height: 300px;
-}
-
-header {
-  background-color: #999;
-  width: 1460px;
-  margin: 0 auto;
 }
 
 ul {
@@ -64,5 +61,12 @@ ul {
 .logo {
   vertical-align: middle;
   height: 30px;
+}
+</style>
+
+<style>
+body {
+  background: linear-gradient(to bottom, #555, #999);
+  background-attachment: fixed;
 }
 </style>
